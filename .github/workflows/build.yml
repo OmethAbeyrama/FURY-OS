@@ -1,0 +1,18 @@
+name: Build FURY OS ISO
+on: workflow_dispatch
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build in Debian container
+        run: |
+          docker run --privileged --rm -v "$PWD:/project" -v "$PWD/build-work:/build-work" -e FURY_BUILD_DIR=/build-work/live -w /project debian:bookworm bash -c 'apt-get update && apt-get install -y bash && bash build.sh'
+          mkdir -p output
+          sudo find "$PWD/build-work/live" -maxdepth 1 -name '*.iso' -exec cp {} output/ \;
+          test -n "$(ls output/*.iso)"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: FURY-OS-ISO
+          path: output/*.iso
