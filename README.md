@@ -1,0 +1,8 @@
+# FURY OS — gaming edition (experimental)
+
+This is a source build, not a prebuilt or tested ISO. Includes XFCE, Firefox, Steam installer, Lutris, FURY wallpaper, an animated dragon Plymouth theme and a browser logo preview. Debian bookworm amd64 base. GPU drivers, game compatibility and boot splash need testing; proprietary NVIDIA drivers are not installed. No graphical installer or persistent setup is included.
+
+## Build without installing Debian on your PC
+Create a GitHub repository and upload the contents of this folder, including `.github/workflows/build.yml`. In Actions select **Build FURY OS ISO** > Run workflow. Download the `FURY-OS-ISO` artifact after success. GitHub Actions usage and storage limits apply. The workflow runs a privileged Debian container on a hosted Linux runner; review scripts before running. If Actions are disabled, enable them in repository settings. Build can fail due to package changes or runner disk limits. This has not been run or boot-tested.
+
+Alternatively use a Debian-compatible Linux build environment with root, network and 20+ GB free: `sudo bash build.sh`. It creates a live ISO in `/var/tmp/fury-os-build`. Test in a VM first; do not install on your main disk. Boot splash depends on graphics and bootloader; may not display in all modes. Steam requires additional setup and game compatibility varies. `dragon.svg` is editable; open `preview.html` for a pulsing preview. The Plymouth theme uses 24 generated frames. The original `fury-logo.svg` is also included. Wallpaper remains the original FURY mark. No disk partitioning is performed by the build script.

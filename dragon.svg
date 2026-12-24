@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+<defs><linearGradient id="metal" x2=".8" y2="1"><stop stop-color="#ff9b9b"/><stop offset=".45" stop-color="#ff1744"/><stop offset="1" stop-color="#73001c"/></linearGradient></defs>
+<g id="dragon" fill="url(#metal)">
+<path d="M144 290 L211 207 184 119 270 174 314 98 333 170 404 128 460 153 516 100 496 186 589 218 660 281 579 274 622 316 550 310 512 347 460 323 402 372 337 357 277 397 201 372 262 341 218 309 Z"/>
+<path fill="#17040a" d="M280 223 L366 191 330 244 399 226 345 282 270 297 311 257 Z M449 201 L547 224 500 247 459 237 Z M501 274 L589 281 545 298 520 291 Z"/>
+<path fill="#fff1d9" d="M466 211 L520 224 483 230 Z"/><path fill="#ff3458" d="M570 311 L700 350 618 345 675 382 553 330 Z"/>
+</g><text x="400" y="477" fill="#ffffff" font-family="sans-serif" font-size="68" font-weight="bold" letter-spacing="12" text-anchor="middle">FURY OS</text><text x="400" y="517" fill="#ff3458" font-family="sans-serif" font-size="17" letter-spacing="6" text-anchor="middle">GAMING EDITION</text>
+</svg>
